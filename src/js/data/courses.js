@@ -1,12 +1,12 @@
-import course1 from "src/assets/images/course-1.png";
-import course2 from "src/assets/images/course-2.png";
-import course3 from "src/assets/images/course-3.png";
-import course4 from "src/assets/images/course-4.png";
-import course5 from "src/assets/images/course-5.png";
-import course6 from "src/assets/images/course-6.png";
-import course7 from "src/assets/images/course-7.png";
-import course8 from "src/assets/images/course-8.png";
-import course9 from "src/assets/images/course-9.png";
+import course1 from "../../assets/images/course-1.png";
+import course2 from "../../assets/images/course-2.png";
+import course3 from "../../assets/images/course-3.png";
+import course4 from "../../assets/images/course-4.png";
+import course5 from "../../assets/images/course-5.png";
+import course6 from "../../assets/images/course-6.png";
+import course7 from "../../assets/images/course-7.png";
+import course8 from "../../assets/images/course-8.png";
+import course9 from "../../assets/images/course-9.png";
 
 export const courses = [
   {
