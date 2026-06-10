@@ -1,3 +1,13 @@
+import course1 from "src/assets/images/course-1.png";
+import course2 from "src/assets/images/course-2.png";
+import course3 from "src/assets/images/course-3.png";
+import course4 from "src/assets/images/course-4.png";
+import course5 from "src/assets/images/course-5.png";
+import course6 from "src/assets/images/course-6.png";
+import course7 from "src/assets/images/course-7.png";
+import course8 from "src/assets/images/course-8.png";
+import course9 from "src/assets/images/course-9.png";
+
 export const courses = [
   {
     id: 1,
@@ -5,7 +15,7 @@ export const courses = [
     title: "The Ultimate Google Ads Training Course",
     author: "Jerome Bell",
     price: 100,
-    image: "src/assets/images/course-1.png",
+    image: course1,
   },
 
   {
@@ -14,7 +24,7 @@ export const courses = [
     title: "Product Management Fundamentals",
     author: "Marvin McKinney",
     price: 480,
-    image: "src/assets/images/course-2.png",
+    image: course2,
   },
 
   {
@@ -23,7 +33,7 @@ export const courses = [
     title: "HR&nbsp;Management and Analytics",
     author: "Leslie Alexander Li",
     price: 200,
-    image: "src/assets/images/course-3.png",
+    image: course3,
   },
 
   {
@@ -32,7 +42,7 @@ export const courses = [
     title: "Brand Management &amp;&nbsp;PR&nbsp;Communications",
     author: "Kristin Watson",
     price: 530,
-    image: "src/assets/images/course-4.png",
+    image: course4,
   },
   {
     id: 5,
@@ -40,7 +50,7 @@ export const courses = [
     title: "Graphic Design Basic",
     author: "Guy Hawkins",
     price: 500,
-    image: "src/assets/images/course-6.png",
+    image: course5,
   },
 
   {
@@ -49,7 +59,7 @@ export const courses = [
     title: "Business Development Management",
     author: "Dianne Russell",
     price: 400,
-    image: "src/assets/images/course-5.png",
+    image: course6,
   },
 
   {
@@ -58,7 +68,7 @@ export const courses = [
     title: "Highload Software Architecture",
     author: "Brooklyn Simmons",
     price: 600,
-    image: "src/assets/images/course-8.png",
+    image: course7,
   },
 
   {
@@ -67,7 +77,7 @@ export const courses = [
     title: "Human Resources&nbsp;&mdash; Selection and Recruitment",
     author: "Kathryn Murphy",
     price: 150,
-    image: "src/assets/images/course-7.png",
+    image: course8,
   },
 
   {
@@ -76,6 +86,6 @@ export const courses = [
     title: "User Experience. Human-centered Design",
     author: "Cody Fisher",
     price: 240,
-    image: "src/assets/images/course-9.png",
+    image: course9,
   },
 ];
