@@ -1,0 +1,65 @@
+@use "../abstracts/fonts" as *;
+
+$font-primary: "Lato", sans-serif;
+
+$fw-regular: 400;
+$fw-bold: 700;
+$fw-black: 900;
+
+@mixin h1 {
+  font-size: 46px;
+  font-weight: $fw-black;
+  line-height: 130%;
+}
+
+@mixin h6 {
+  font-size: 16px;
+  font-weight: $fw-bold;
+  line-height: 150%;
+}
+
+//  lead
+
+@mixin lead-bold {
+  font-size: 20px;
+  font-weight: $fw-bold;
+  line-height: 150%;
+}
+
+//  large
+
+@mixin large-regular {
+  font-size: 18px;
+  font-weight: $fw-regular;
+  line-height: 150%;
+}
+
+@mixin large-bold {
+  font-size: 20px;
+  font-weight: $fw-bold;
+  line-height: 150%;
+}
+
+//  base
+
+@mixin base-bold {
+  font-size: 16px;
+  font-weight: $fw-bold;
+  line-height: 160%;
+}
+
+//  small
+
+@mixin small-regular {
+  font-size: 14px;
+  font-weight: $fw-regular;
+  line-height: 150%;
+}
+
+//  extra extra small
+
+@mixin extra-extra-small-bold {
+  font-size: 10px;
+  font-weight: $fw-bold;
+  line-height: 150%;
+}

@@ -1,0 +1,11 @@
+@use "./abstracts/fonts";
+@use "./abstracts/colors";
+@use "./abstracts/shadows";
+@use "./abstracts/typography";
+
+@use "./base/reset";
+@use "./base/base";
+@use "./blocks/courses";
+@use "./blocks/categories";
+@use "./blocks/search";
+@use "./blocks/course-card";

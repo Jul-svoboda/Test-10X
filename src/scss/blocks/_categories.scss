@@ -1,0 +1,42 @@
+@use "../abstracts/colors" as *;
+@use "../abstracts/typography" as *;
+.categories {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.category {
+  display: flex;
+  gap: 4px;
+
+  padding: 10px 20px;
+
+  border: 1px solid transparent;
+  border-radius: 4px;
+
+  color: $gray-600;
+
+  @include base-bold;
+
+  transition:
+    color 0.2s ease,
+    border-color 0.2s ease;
+
+  &__count {
+    display: flex;
+    justify-content: center;
+
+    @include extra-extra-small-bold;
+  }
+
+  &:hover {
+    border-color: $color-primary;
+    color: $color-primary;
+  }
+
+  &--active {
+    border-color: $color-primary;
+    color: $color-primary;
+  }
+}

@@ -1,0 +1,97 @@
+@use "../abstracts/colors" as *;
+@use "../abstracts/typography" as *;
+@use "../abstracts/shadows" as *;
+
+.course-card {
+  display: flex;
+  max-width: 390px;
+  flex-direction: column;
+  background-color: $color-white;
+  border-radius: 4px;
+  overflow: hidden;
+  box-shadow: $shadow-small;
+
+  transition:
+    transform 0.2s ease,
+    box-shadow 0.2s ease;
+
+  &__body {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    padding: 24px;
+  }
+
+  &__img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+  }
+  &__image {
+    aspect-ratio: 390 / 214;
+  }
+
+  &__category {
+    padding: 1px 8px;
+    width: fit-content;
+    border-radius: 4px;
+
+    color: $color-white;
+
+    @include small-regular;
+
+    &--marketing {
+      background-color: $color-success;
+    }
+
+    &--management {
+      background-color: $color-info;
+    }
+
+    &--design {
+      background-color: $color-design;
+    }
+
+    &--hr-recruiting {
+      background-color: $color-warning;
+    }
+
+    &--development {
+      background-color: $color-development;
+    }
+  }
+
+  &__title {
+    @include lead-bold;
+    color: $gray-900;
+  }
+
+  &__divider {
+    width: 1px;
+    height: 16px;
+    background-color: $gray-700;
+  }
+
+  &__footer {
+    display: flex;
+    align-items: center;
+    flex-direction: row;
+    gap: 8px;
+  }
+
+  &__price {
+    @include large-bold;
+    color: $color-primary;
+  }
+
+  &__author {
+    @include large-regular;
+    color: $gray-700;
+  }
+
+  &:hover {
+    transform: translateY(-2px);
+    box-shadow: $shadow-regular;
+  }
+}
